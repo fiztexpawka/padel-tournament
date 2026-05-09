@@ -1,0 +1,959 @@
+{
+  "players": [
+    {
+      "name": "Alex K"
+    },
+    {
+      "name": "Denis"
+    },
+    {
+      "name": "Danil"
+    },
+    {
+      "name": "Alyona"
+    },
+    {
+      "name": "Zinovii"
+    },
+    {
+      "name": "Natasha"
+    },
+    {
+      "name": "Slava"
+    },
+    {
+      "name": "Artem"
+    },
+    {
+      "name": "Nikita"
+    },
+    {
+      "name": "Angelina"
+    },
+    {
+      "name": "Katya K"
+    },
+    {
+      "name": "Katya Ev"
+    },
+    {
+      "name": "Yaro"
+    },
+    {
+      "name": "Dima"
+    },
+    {
+      "name": "Sergei"
+    },
+    {
+      "name": "Diana"
+    },
+    {
+      "name": "Pavel"
+    },
+    {
+      "name": "Zhenya"
+    },
+    {
+      "name": "Vanessa"
+    },
+    {
+      "name": "Ignat"
+    }
+  ],
+  "config": {
+    "courts_per_round": [
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "max_spread_per_round": [
+      4,
+      4,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "min_spread_per_round": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_team_gap": 1,
+    "player_min_overrides": {
+      "Zhenya": 3
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "courts": 3,
+      "max_spread": 4,
+      "min_spread": 2,
+      "matches": [
+        {
+          "court": 1,
+          "team_a": [
+            {
+              "name": "Denis"
+            },
+            {
+              "name": "Zhenya"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Diana"
+            },
+            {
+              "name": "Ignat"
+            }
+          ],
+          "team_a_sum": 7,
+          "team_b_sum": 6
+        },
+        {
+          "court": 2,
+          "team_a": [
+            {
+              "name": "Alyona"
+            },
+            {
+              "name": "Nikita"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Slava"
+            },
+            {
+              "name": "Zinovii"
+            }
+          ],
+          "team_a_sum": 5,
+          "team_b_sum": 6
+        },
+        {
+          "court": 3,
+          "team_a": [
+            {
+              "name": "Natasha"
+            },
+            {
+              "name": "Yaro"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Vanessa"
+            },
+            {
+              "name": "Dima"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 4
+        }
+      ],
+      "resting": [
+        {
+          "name": "Katya K"
+        },
+        {
+          "name": "Pavel"
+        },
+        {
+          "name": "Sergei"
+        },
+        {
+          "name": "Alex K"
+        },
+        {
+          "name": "Katya Ev"
+        },
+        {
+          "name": "Danil"
+        },
+        {
+          "name": "Angelina"
+        },
+        {
+          "name": "Artem"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "courts": 3,
+      "max_spread": 4,
+      "min_spread": 0,
+      "matches": [
+        {
+          "court": 1,
+          "team_a": [
+            {
+              "name": "Angelina"
+            },
+            {
+              "name": "Pavel"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Artem"
+            },
+            {
+              "name": "Ignat"
+            }
+          ],
+          "team_a_sum": 7,
+          "team_b_sum": 8
+        },
+        {
+          "court": 2,
+          "team_a": [
+            {
+              "name": "Danil"
+            },
+            {
+              "name": "Yaro"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Katya K"
+            },
+            {
+              "name": "Sergei"
+            }
+          ],
+          "team_a_sum": 6,
+          "team_b_sum": 6
+        },
+        {
+          "court": 3,
+          "team_a": [
+            {
+              "name": "Alex K"
+            },
+            {
+              "name": "Slava"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Denis"
+            },
+            {
+              "name": "Katya Ev"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 4
+        }
+      ],
+      "resting": [
+        {
+          "name": "Alyona"
+        },
+        {
+          "name": "Zhenya"
+        },
+        {
+          "name": "Diana"
+        },
+        {
+          "name": "Nikita"
+        },
+        {
+          "name": "Vanessa"
+        },
+        {
+          "name": "Zinovii"
+        },
+        {
+          "name": "Natasha"
+        },
+        {
+          "name": "Dima"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "courts": 4,
+      "max_spread": 3,
+      "min_spread": 0,
+      "matches": [
+        {
+          "court": 1,
+          "team_a": [
+            {
+              "name": "Danil"
+            },
+            {
+              "name": "Zhenya"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Artem"
+            },
+            {
+              "name": "Nikita"
+            }
+          ],
+          "team_a_sum": 8,
+          "team_b_sum": 8
+        },
+        {
+          "court": 2,
+          "team_a": [
+            {
+              "name": "Angelina"
+            },
+            {
+              "name": "Zinovii"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Dima"
+            },
+            {
+              "name": "Pavel"
+            }
+          ],
+          "team_a_sum": 7,
+          "team_b_sum": 7
+        },
+        {
+          "court": 3,
+          "team_a": [
+            {
+              "name": "Alex K"
+            },
+            {
+              "name": "Sergei"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Diana"
+            },
+            {
+              "name": "Katya K"
+            }
+          ],
+          "team_a_sum": 5,
+          "team_b_sum": 5
+        },
+        {
+          "court": 4,
+          "team_a": [
+            {
+              "name": "Alyona"
+            },
+            {
+              "name": "Katya Ev"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Natasha"
+            },
+            {
+              "name": "Vanessa"
+            }
+          ],
+          "team_a_sum": 3,
+          "team_b_sum": 2
+        }
+      ],
+      "resting": [
+        {
+          "name": "Denis"
+        },
+        {
+          "name": "Yaro"
+        },
+        {
+          "name": "Slava"
+        },
+        {
+          "name": "Ignat"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "courts": 4,
+      "max_spread": 3,
+      "min_spread": 0,
+      "matches": [
+        {
+          "court": 1,
+          "team_a": [
+            {
+              "name": "Angelina"
+            },
+            {
+              "name": "Ignat"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Katya K"
+            },
+            {
+              "name": "Zinovii"
+            }
+          ],
+          "team_a_sum": 7,
+          "team_b_sum": 7
+        },
+        {
+          "court": 2,
+          "team_a": [
+            {
+              "name": "Natasha"
+            },
+            {
+              "name": "Nikita"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Denis"
+            },
+            {
+              "name": "Sergei"
+            }
+          ],
+          "team_a_sum": 5,
+          "team_b_sum": 5
+        },
+        {
+          "court": 3,
+          "team_a": [
+            {
+              "name": "Alyona"
+            },
+            {
+              "name": "Pavel"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Katya Ev"
+            },
+            {
+              "name": "Yaro"
+            }
+          ],
+          "team_a_sum": 5,
+          "team_b_sum": 5
+        },
+        {
+          "court": 4,
+          "team_a": [
+            {
+              "name": "Vanessa"
+            },
+            {
+              "name": "Slava"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Alex K"
+            },
+            {
+              "name": "Diana"
+            }
+          ],
+          "team_a_sum": 3,
+          "team_b_sum": 4
+        }
+      ],
+      "resting": [
+        {
+          "name": "Dima"
+        },
+        {
+          "name": "Zhenya"
+        },
+        {
+          "name": "Artem"
+        },
+        {
+          "name": "Danil"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "courts": 4,
+      "max_spread": 2,
+      "min_spread": 0,
+      "matches": [
+        {
+          "court": 1,
+          "team_a": [
+            {
+              "name": "Katya K"
+            },
+            {
+              "name": "Zhenya"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Pavel"
+            },
+            {
+              "name": "Zinovii"
+            }
+          ],
+          "team_a_sum": 8,
+          "team_b_sum": 8
+        },
+        {
+          "court": 2,
+          "team_a": [
+            {
+              "name": "Diana"
+            },
+            {
+              "name": "Nikita"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Katya Ev"
+            },
+            {
+              "name": "Artem"
+            }
+          ],
+          "team_a_sum": 6,
+          "team_b_sum": 6
+        },
+        {
+          "court": 3,
+          "team_a": [
+            {
+              "name": "Alex K"
+            },
+            {
+              "name": "Ignat"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Dima"
+            },
+            {
+              "name": "Sergei"
+            }
+          ],
+          "team_a_sum": 6,
+          "team_b_sum": 6
+        },
+        {
+          "court": 4,
+          "team_a": [
+            {
+              "name": "Alyona"
+            },
+            {
+              "name": "Angelina"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Natasha"
+            },
+            {
+              "name": "Danil"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 4
+        }
+      ],
+      "resting": [
+        {
+          "name": "Yaro"
+        },
+        {
+          "name": "Vanessa"
+        },
+        {
+          "name": "Slava"
+        },
+        {
+          "name": "Denis"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "courts": 4,
+      "max_spread": 2,
+      "min_spread": 0,
+      "matches": [
+        {
+          "court": 1,
+          "team_a": [
+            {
+              "name": "Dima"
+            },
+            {
+              "name": "Zhenya"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Artem"
+            },
+            {
+              "name": "Pavel"
+            }
+          ],
+          "team_a_sum": 8,
+          "team_b_sum": 8
+        },
+        {
+          "court": 2,
+          "team_a": [
+            {
+              "name": "Danil"
+            },
+            {
+              "name": "Nikita"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Yaro"
+            },
+            {
+              "name": "Ignat"
+            }
+          ],
+          "team_a_sum": 7,
+          "team_b_sum": 7
+        },
+        {
+          "court": 3,
+          "team_a": [
+            {
+              "name": "Vanessa"
+            },
+            {
+              "name": "Angelina"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Alex K"
+            },
+            {
+              "name": "Denis"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 4
+        },
+        {
+          "court": 4,
+          "team_a": [
+            {
+              "name": "Natasha"
+            },
+            {
+              "name": "Katya K"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Diana"
+            },
+            {
+              "name": "Slava"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 4
+        }
+      ],
+      "resting": [
+        {
+          "name": "Katya Ev"
+        },
+        {
+          "name": "Alyona"
+        },
+        {
+          "name": "Zinovii"
+        },
+        {
+          "name": "Sergei"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "courts": 4,
+      "max_spread": 2,
+      "min_spread": 0,
+      "matches": [
+        {
+          "court": 1,
+          "team_a": [
+            {
+              "name": "Artem"
+            },
+            {
+              "name": "Zhenya"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Ignat"
+            },
+            {
+              "name": "Zinovii"
+            }
+          ],
+          "team_a_sum": 9,
+          "team_b_sum": 8
+        },
+        {
+          "court": 2,
+          "team_a": [
+            {
+              "name": "Alex K"
+            },
+            {
+              "name": "Nikita"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Danil"
+            },
+            {
+              "name": "Pavel"
+            }
+          ],
+          "team_a_sum": 6,
+          "team_b_sum": 7
+        },
+        {
+          "court": 3,
+          "team_a": [
+            {
+              "name": "Alyona"
+            },
+            {
+              "name": "Sergei"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Denis"
+            },
+            {
+              "name": "Dima"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 5
+        },
+        {
+          "court": 4,
+          "team_a": [
+            {
+              "name": "Vanessa"
+            },
+            {
+              "name": "Yaro"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Katya Ev"
+            },
+            {
+              "name": "Slava"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 4
+        }
+      ],
+      "resting": [
+        {
+          "name": "Natasha"
+        },
+        {
+          "name": "Diana"
+        },
+        {
+          "name": "Angelina"
+        },
+        {
+          "name": "Katya K"
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "courts": 4,
+      "max_spread": 2,
+      "min_spread": 0,
+      "matches": [
+        {
+          "court": 1,
+          "team_a": [
+            {
+              "name": "Yaro"
+            },
+            {
+              "name": "Zhenya"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Artem"
+            },
+            {
+              "name": "Zinovii"
+            }
+          ],
+          "team_a_sum": 8,
+          "team_b_sum": 8
+        },
+        {
+          "court": 2,
+          "team_a": [
+            {
+              "name": "Katya Ev"
+            },
+            {
+              "name": "Sergei"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Slava"
+            },
+            {
+              "name": "Angelina"
+            }
+          ],
+          "team_a_sum": 5,
+          "team_b_sum": 5
+        },
+        {
+          "court": 3,
+          "team_a": [
+            {
+              "name": "Natasha"
+            },
+            {
+              "name": "Dima"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Vanessa"
+            },
+            {
+              "name": "Danil"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 4
+        },
+        {
+          "court": 4,
+          "team_a": [
+            {
+              "name": "Alyona"
+            },
+            {
+              "name": "Katya K"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Denis"
+            },
+            {
+              "name": "Diana"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 4
+        }
+      ],
+      "resting": [
+        {
+          "name": "Nikita"
+        },
+        {
+          "name": "Alex K"
+        },
+        {
+          "name": "Ignat"
+        },
+        {
+          "name": "Pavel"
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "repeat_partners": 0,
+    "repeat_opponents": 14,
+    "back_to_back_rests": 0,
+    "play_count": {
+      "Alex K": 6,
+      "Denis": 6,
+      "Danil": 6,
+      "Alyona": 6,
+      "Zinovii": 6,
+      "Natasha": 6,
+      "Slava": 6,
+      "Artem": 6,
+      "Nikita": 6,
+      "Angelina": 6,
+      "Katya K": 6,
+      "Katya Ev": 6,
+      "Yaro": 6,
+      "Dima": 6,
+      "Sergei": 6,
+      "Diana": 6,
+      "Pavel": 6,
+      "Zhenya": 6,
+      "Vanessa": 6,
+      "Ignat": 6
+    }
+  }
+}

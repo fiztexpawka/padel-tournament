@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Padel Americano · Schedule</title>
+<style>
+:root {
+  --bg: #0d0d14;
+  --bg-soft: #14141d;
+  --card: #1a1a25;
+  --card-soft: #22222e;
+  --ink: #ececf2;
+  --muted: #8a8a98;
+  --line: #2a2a38;
+  --line-soft: #20202c;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "SF Pro Display", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Header ---------- */
+header.page {
+  background: radial-gradient(circle at 50% 0%, #2a2a3e 0%, #14141d 70%);
+  padding: 40px 24px 36px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+.logo {
+  display: block;
+  margin: 0 auto 24px;
+  max-width: min(820px, 94%);
+  max-height: 380px;
+  height: auto;
+}
+header.page h1 {
+  margin: 0 0 12px;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--ink);
+}
+#comicsBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #ff6a3d 0%, #ff3d8a 50%, #a44fff 100%);
+  background-size: 200% 200%;
+  animation: shimmer 6s ease-in-out infinite;
+  border: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 800;
+  padding: 16px 34px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+  letter-spacing: 0.01em;
+  box-shadow: 0 8px 28px rgba(255,61,138,0.4), 0 0 0 1px rgba(255,255,255,0.08) inset;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+#comicsBtn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 32px rgba(255,61,138,0.55), 0 0 0 1px rgba(255,255,255,0.12) inset;
+}
+#comicsBtn:active { transform: translateY(0) scale(1); }
+#comicsBtn .emoji { font-size: 22px; }
+@keyframes shimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* ---------- Modal overlay ---------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.92);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  cursor: pointer;
+  padding: 20px;
+  animation: fadeIn 0.18s ease-out;
+}
+.modal-overlay.show { display: flex; }
+.modal-overlay img {
+  max-width: 95vw;
+  max-height: 95vh;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  border-radius: 10px;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- Layout ---------- */
+main {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 28px 16px 64px;
+}
+section.round {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px 24px 24px;
+  margin-bottom: 22px;
+}
+.round-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+}
+.round-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  color: var(--ink);
+}
+.round-meta { display: flex; gap: 6px; flex-wrap: wrap; }
+.badge {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #2a2a38;
+  color: #c0c0d0;
+}
+.badge-mix { background: rgba(255,150,80,0.18); color: #ffb077; }
+.badge-tight { background: rgba(91,154,255,0.18); color: #7bb0ff; }
+
+/* ---------- Courts ---------- */
+.courts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+.court {
+  background: var(--card-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+}
+.court-header {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.team {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+}
+.team-label {
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--muted);
+  width: 18px;
+}
+.team-chips {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.team-total {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  background: var(--bg);
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+
+/* ---------- Player chips (BIGGER) ---------- */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 6px 6px 14px;
+  background: var(--chip-bg);
+  color: var(--chip-fg);
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.chip-bracket {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  background: var(--chip-fg);
+  color: #14141d;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+.vs {
+  text-align: center;
+  font-weight: 800;
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.18em;
+  padding: 4px 0;
+}
+
+/* ---------- Resting ---------- */
+.resting {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--line);
+}
+.resting-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.resting-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* ---------- Audit ---------- */
+.audit {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 22px;
+}
+.audit h2 { margin: 0 0 16px; font-size: 22px; }
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.stat {
+  background: var(--card-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+.stat-value { font-size: 30px; font-weight: 800; line-height: 1; }
+.stat-label { font-size: 12px; color: var(--muted); margin-top: 6px; }
+.player-table summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 8px 0;
+  color: var(--muted);
+}
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); font-size: 15px; }
+th { font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+.bracket-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  font-weight: 800;
+  font-size: 13px;
+}
+.bracket-1 { background: rgba(91,154,255,0.18); color: #7bb0ff; }
+.bracket-2 { background: rgba(95,212,126,0.18); color: #6fdc8c; }
+.bracket-3 { background: rgba(255,184,77,0.18); color: #ffc36b; }
+.bracket-4 { background: rgba(255,107,107,0.18); color: #ff8585; }
+.bracket-5 { background: rgba(191,133,255,0.18); color: #cba0ff; }
+
+/* ---------- Loader / fallback ---------- */
+#loader, #fallback {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
+  margin-top: 12px;
+  color: var(--ink);
+}
+#fallback { display: none; }
+#fallback.show { display: block; }
+#loader.hide { display: none; }
+#fallback h3 { margin-top: 0; }
+#fallback code { background: #14141d; padding: 2px 6px; border-radius: 4px; font-size: 13px; color: #c0c0d0; }
+#fallback ol { margin: 12px 0; padding-left: 22px; }
+#fallback li { margin: 6px 0; }
+#fallback a { color: #8aa6ff; }
+#filepicker {
+  display: block;
+  margin-top: 12px;
+  padding: 16px;
+  border: 2px dashed var(--line);
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  color: var(--muted);
+}
+#filepicker.dragover { border-color: #8aa6ff; background: rgba(138,166,255,0.08); }
+
+/* ---------- Public mode (hide level info) ---------- */
+body.public-mode .chip-bracket,
+body.public-mode .team-total,
+body.public-mode .bracket-pill,
+body.public-mode .legend-row,
+body.public-mode .spread-badge,
+body.public-mode .audit table th:nth-child(2),
+body.public-mode .audit table td:nth-child(2) {
+  display: none;
+}
+body.public-mode .chip { padding: 6px 14px; }
+
+/* ---------- Print ---------- */
+@media print {
+  body { background: white; color: black; }
+  header.page { background: white; color: black; border-bottom: 2px solid #000; }
+  section.round, .audit { border: 1px solid #ccc; break-inside: avoid; background: white; color: black; }
+  .court { background: white; }
+  #comicsBtn, .modal-overlay { display: none !important; }
+}
+</style>
+</head>
+<body class="public-mode">
+<header class="page">
+  <img class="logo" src="header.png" alt="Padel Americano" onerror="this.style.display='none'" />
+  <h1 id="title">Padel Americano</h1>
+  <button id="comicsBtn" type="button">
+    <span class="emoji">📖</span>
+    <span>Read the Comics!</span>
+  </button>
+</header>
+<div id="comicsOverlay" class="modal-overlay" role="dialog" aria-label="Comics">
+  <img src="comics.png" alt="Comics" />
+</div>
+<main id="root">
+  <div id="loader">Loading <code>schedule.json</code>…</div>
+  <div id="fallback">
+    <h3>Couldn't load schedule.json automatically</h3>
+    <p>Browsers block <code>fetch()</code> on local files. Two ways to view:</p>
+    <ol>
+      <li>Run a local server (recommended):
+        <br><code>cd /home/pborin/personal/padel &amp;&amp; python3 -m http.server 8000</code>
+        <br>Then open <a href="http://localhost:8000/schedule.html">http://localhost:8000/schedule.html</a></li>
+      <li>Or drop <code>schedule.json</code> below:</li>
+    </ol>
+    <label id="filepicker" for="fileinput">Click to choose, or drag and drop schedule.json here</label>
+    <input id="fileinput" type="file" accept=".json,application/json" hidden>
+  </div>
+</main>
+<script>
+// Per-player palette — 24 visually distinct colors, no relation to brackets.
+// Assigned by alphabetical position so every player gets the same color every run.
+const PALETTE = [
+  "#ff6b6b", "#ff9f43", "#feca57", "#5fd47e", "#1dd1a1",
+  "#48dbfb", "#5e9bff", "#a55eea", "#f368e0", "#ff7a8a",
+  "#ffa07a", "#ffd166", "#06d6a0", "#26c6da", "#7c89ff",
+  "#c084fc", "#f78fb3", "#ec7676", "#ffaf6b", "#dcd17b",
+  "#86d57a", "#5dd0c2", "#9bb5ff", "#d391ff",
+];
+let PLAYER_COLORS = {};
+
+function hexToRgba(hex, a) {
+  const n = parseInt(hex.slice(1), 16);
+  return `rgba(${(n>>16)&255},${(n>>8)&255},${n&255},${a})`;
+}
+
+function escapeHTML(s) {
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+}
+
+function chip(player) {
+  const fg = PLAYER_COLORS[player.name] || "#bbbbcc";
+  const bg = hexToRgba(fg, 0.18);
+  const bracketBadge = (player.bracket != null)
+    ? `<span class="chip-bracket">${player.bracket}</span>`
+    : '';
+  return `<span class="chip" style="--chip-bg:${bg};--chip-fg:${fg}">
+    <span class="chip-name">${escapeHTML(player.name)}</span>
+    ${bracketBadge}
+  </span>`;
+}
+
+function teamHTML(team, label, sum) {
+  const chips = team.map(chip).join('');
+  return `<div class="team">
+    <div class="team-label">${label}</div>
+    <div class="team-chips">${chips}</div>
+    <div class="team-total">Σ ${sum}</div>
+  </div>`;
+}
+
+function courtHTML(match) {
+  return `<div class="court">
+    <div class="court-header">Court ${match.court}</div>
+    ${teamHTML(match.team_a, 'A', match.team_a_sum)}
+    <div class="vs">vs</div>
+    ${teamHTML(match.team_b, 'B', match.team_b_sum)}
+  </div>`;
+}
+
+function spreadBadge(min_spread, max_spread) {
+  if (min_spread > 0) return `<span class="badge badge-mix spread-badge">mixing · spread ${min_spread}–${max_spread}</span>`;
+  if (max_spread <= 2) return `<span class="badge badge-tight spread-badge">tight · max spread ${max_spread}</span>`;
+  return `<span class="badge spread-badge">max spread ${max_spread}</span>`;
+}
+
+function roundHTML(rnd) {
+  const courts = rnd.matches.map(courtHTML).join('');
+  let resting = '';
+  if (rnd.resting && rnd.resting.length) {
+    const chips = rnd.resting.map(chip).join('');
+    resting = `<div class="resting">
+      <div class="resting-label">Resting</div>
+      <div class="resting-chips">${chips}</div>
+    </div>`;
+  }
+  return `<section class="round">
+    <header class="round-header">
+      <h2>Round ${rnd.round}</h2>
+      <div class="round-meta">
+        <span class="badge">${rnd.matches.length} courts</span>
+        ${spreadBadge(rnd.min_spread, rnd.max_spread)}
+      </div>
+    </header>
+    <div class="courts">${courts}</div>
+    ${resting}
+  </section>`;
+}
+
+function auditHTML(data) {
+  const a = data.audit;
+  const playerRows = data.players
+    .slice()
+    .sort((x, y) => y.bracket - x.bracket || x.name.localeCompare(y.name))
+    .map(p => `<tr>
+      <td>${escapeHTML(p.name)}</td>
+      <td><span class="bracket-pill bracket-${p.bracket}">${p.bracket}</span></td>
+      <td>${a.play_count[p.name] || 0}</td>
+    </tr>`).join('');
+  return `<section class="audit">
+    <h2>Tournament summary</h2>
+    <div class="stats">
+      <div class="stat"><div class="stat-value">${a.repeat_partners}</div><div class="stat-label">Repeat partnerships</div></div>
+      <div class="stat"><div class="stat-value">${a.repeat_opponents}</div><div class="stat-label">Repeat opponent pairs</div></div>
+      <div class="stat"><div class="stat-value">${a.back_to_back_rests}</div><div class="stat-label">Back-to-back rests</div></div>
+      <div class="stat"><div class="stat-value">${data.players.length}</div><div class="stat-label">Players</div></div>
+    </div>
+    <details class="player-table">
+      <summary>Plays per player</summary>
+      <table>
+        <thead><tr><th>Player</th><th>Bracket</th><th>Matches</th></tr></thead>
+        <tbody>${playerRows}</tbody>
+      </table>
+    </details>
+  </section>`;
+}
+
+function render(data) {
+  // Build stable per-player color map (alphabetical by name → palette index).
+  PLAYER_COLORS = {};
+  [...data.players]
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .forEach((p, i) => { PLAYER_COLORS[p.name] = PALETTE[i % PALETTE.length]; });
+
+  const root = document.getElementById('root');
+  root.innerHTML = `
+    ${data.rounds.map(roundHTML).join('')}
+    ${auditHTML(data)}
+  `;
+}
+
+// Try to fetch schedule.json; fall back to file picker if blocked.
+fetch('schedule.json', { cache: 'no-store' })
+  .then(r => { if (!r.ok) throw new Error('not found'); return r.json(); })
+  .then(render)
+  .catch(() => {
+    document.getElementById('loader').classList.add('hide');
+    document.getElementById('fallback').classList.add('show');
+  });
+
+const picker = document.getElementById('filepicker');
+const input = document.getElementById('fileinput');
+function readFile(file) {
+  const reader = new FileReader();
+  reader.onload = () => {
+    try { render(JSON.parse(reader.result)); }
+    catch (err) { alert('Invalid JSON: ' + err.message); }
+  };
+  reader.readAsText(file);
+}
+input.addEventListener('change', e => { if (e.target.files[0]) readFile(e.target.files[0]); });
+['dragenter', 'dragover'].forEach(ev =>
+  picker.addEventListener(ev, e => { e.preventDefault(); picker.classList.add('dragover'); })
+);
+['dragleave', 'drop'].forEach(ev =>
+  picker.addEventListener(ev, e => { e.preventDefault(); picker.classList.remove('dragover'); })
+);
+picker.addEventListener('drop', e => { if (e.dataTransfer.files[0]) readFile(e.dataTransfer.files[0]); });
+
+// Comics overlay
+const comicsBtn = document.getElementById('comicsBtn');
+const comicsOverlay = document.getElementById('comicsOverlay');
+comicsBtn.addEventListener('click', () => comicsOverlay.classList.add('show'));
+comicsOverlay.addEventListener('click', () => comicsOverlay.classList.remove('show'));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') comicsOverlay.classList.remove('show');
+});
+
+// If header.png loaded successfully, hide the fallback H1.
+const logoImg = document.querySelector('.logo');
+if (logoImg) {
+  logoImg.addEventListener('load', () => {
+    const t = document.getElementById('title');
+    if (t) t.style.display = 'none';
+  });
+}
+</script>
+</body>
+</html>
