@@ -106,9 +106,10 @@
       "matches": [
         {
           "court": 1,
+          "court_name": "Central Court",
           "team_a": [
             {
-              "name": "Denis"
+              "name": "Alex K"
             },
             {
               "name": "Zhenya"
@@ -119,7 +120,7 @@
               "name": "Diana"
             },
             {
-              "name": "Ignat"
+              "name": "Artem"
             }
           ],
           "team_a_sum": 7,
@@ -127,9 +128,10 @@
         },
         {
           "court": 2,
+          "court_name": "Outdoor Court 8",
           "team_a": [
             {
-              "name": "Alyona"
+              "name": "Katya Ev"
             },
             {
               "name": "Nikita"
@@ -140,50 +142,36 @@
               "name": "Slava"
             },
             {
-              "name": "Zinovii"
+              "name": "Ignat"
             }
           ],
-          "team_a_sum": 5,
+          "team_a_sum": 6,
           "team_b_sum": 6
         },
         {
           "court": 3,
+          "court_name": "Oysho Court 5",
           "team_a": [
             {
-              "name": "Natasha"
+              "name": "Alyona"
             },
             {
-              "name": "Yaro"
+              "name": "Pavel"
             }
           ],
           "team_b": [
             {
-              "name": "Vanessa"
+              "name": "Natasha"
             },
             {
-              "name": "Dima"
+              "name": "Zinovii"
             }
           ],
-          "team_a_sum": 4,
-          "team_b_sum": 4
+          "team_a_sum": 5,
+          "team_b_sum": 5
         }
       ],
       "resting": [
-        {
-          "name": "Katya K"
-        },
-        {
-          "name": "Pavel"
-        },
-        {
-          "name": "Sergei"
-        },
-        {
-          "name": "Alex K"
-        },
-        {
-          "name": "Katya Ev"
-        },
         {
           "name": "Danil"
         },
@@ -191,7 +179,22 @@
           "name": "Angelina"
         },
         {
-          "name": "Artem"
+          "name": "Sergei"
+        },
+        {
+          "name": "Vanessa"
+        },
+        {
+          "name": "Denis"
+        },
+        {
+          "name": "Katya K"
+        },
+        {
+          "name": "Yaro"
+        },
+        {
+          "name": "Dima"
         }
       ]
     },
@@ -203,33 +206,35 @@
       "matches": [
         {
           "court": 1,
+          "court_name": "Central Court",
           "team_a": [
             {
-              "name": "Angelina"
-            },
-            {
-              "name": "Pavel"
-            }
-          ],
-          "team_b": [
-            {
-              "name": "Artem"
+              "name": "Alex K"
             },
             {
               "name": "Ignat"
             }
           ],
-          "team_a_sum": 7,
-          "team_b_sum": 8
+          "team_b": [
+            {
+              "name": "Angelina"
+            },
+            {
+              "name": "Danil"
+            }
+          ],
+          "team_a_sum": 6,
+          "team_b_sum": 6
         },
         {
           "court": 2,
+          "court_name": "Outdoor Court 8",
           "team_a": [
             {
-              "name": "Danil"
+              "name": "Dima"
             },
             {
-              "name": "Yaro"
+              "name": "Nikita"
             }
           ],
           "team_b": [
@@ -240,29 +245,30 @@
               "name": "Sergei"
             }
           ],
-          "team_a_sum": 6,
+          "team_a_sum": 7,
           "team_b_sum": 6
         },
         {
           "court": 3,
+          "court_name": "Oysho Court 5",
           "team_a": [
-            {
-              "name": "Alex K"
-            },
-            {
-              "name": "Slava"
-            }
-          ],
-          "team_b": [
             {
               "name": "Denis"
             },
             {
-              "name": "Katya Ev"
+              "name": "Yaro"
             }
           ],
-          "team_a_sum": 4,
-          "team_b_sum": 4
+          "team_b": [
+            {
+              "name": "Slava"
+            },
+            {
+              "name": "Vanessa"
+            }
+          ],
+          "team_a_sum": 5,
+          "team_b_sum": 5
         }
       ],
       "resting": [
@@ -270,16 +276,16 @@
           "name": "Alyona"
         },
         {
-          "name": "Zhenya"
+          "name": "Pavel"
         },
         {
           "name": "Diana"
         },
         {
-          "name": "Nikita"
+          "name": "Artem"
         },
         {
-          "name": "Vanessa"
+          "name": "Zhenya"
         },
         {
           "name": "Zinovii"
@@ -288,7 +294,7 @@
           "name": "Natasha"
         },
         {
-          "name": "Dima"
+          "name": "Katya Ev"
         }
       ]
     },
@@ -300,9 +306,10 @@
       "matches": [
         {
           "court": 1,
+          "court_name": "Central Court",
           "team_a": [
             {
-              "name": "Danil"
+              "name": "Angelina"
             },
             {
               "name": "Zhenya"
@@ -310,10 +317,10 @@
           ],
           "team_b": [
             {
-              "name": "Artem"
+              "name": "Pavel"
             },
             {
-              "name": "Nikita"
+              "name": "Zinovii"
             }
           ],
           "team_a_sum": 8,
@@ -321,30 +328,32 @@
         },
         {
           "court": 2,
+          "court_name": "Outdoor Court 8",
           "team_a": [
             {
-              "name": "Angelina"
+              "name": "Natasha"
             },
             {
-              "name": "Zinovii"
+              "name": "Artem"
             }
           ],
           "team_b": [
             {
-              "name": "Dima"
+              "name": "Denis"
             },
             {
-              "name": "Pavel"
+              "name": "Dima"
             }
           ],
-          "team_a_sum": 7,
-          "team_b_sum": 7
+          "team_a_sum": 5,
+          "team_b_sum": 5
         },
         {
           "court": 3,
+          "court_name": "Oysho Court 5",
           "team_a": [
             {
-              "name": "Alex K"
+              "name": "Danil"
             },
             {
               "name": "Sergei"
@@ -352,46 +361,47 @@
           ],
           "team_b": [
             {
-              "name": "Diana"
+              "name": "Katya K"
             },
             {
-              "name": "Katya K"
+              "name": "Yaro"
             }
           ],
-          "team_a_sum": 5,
-          "team_b_sum": 5
+          "team_a_sum": 6,
+          "team_b_sum": 6
         },
         {
           "court": 4,
+          "court_name": "Outdoor Court 7",
           "team_a": [
             {
               "name": "Alyona"
             },
             {
-              "name": "Katya Ev"
+              "name": "Vanessa"
             }
           ],
           "team_b": [
             {
-              "name": "Natasha"
+              "name": "Diana"
             },
             {
-              "name": "Vanessa"
+              "name": "Katya Ev"
             }
           ],
-          "team_a_sum": 3,
-          "team_b_sum": 2
+          "team_a_sum": 4,
+          "team_b_sum": 4
         }
       ],
       "resting": [
         {
-          "name": "Denis"
-        },
-        {
-          "name": "Yaro"
-        },
-        {
           "name": "Slava"
+        },
+        {
+          "name": "Nikita"
+        },
+        {
+          "name": "Alex K"
         },
         {
           "name": "Ignat"
@@ -406,51 +416,10 @@
       "matches": [
         {
           "court": 1,
+          "court_name": "Central Court",
           "team_a": [
-            {
-              "name": "Angelina"
-            },
-            {
-              "name": "Ignat"
-            }
-          ],
-          "team_b": [
             {
               "name": "Katya K"
-            },
-            {
-              "name": "Zinovii"
-            }
-          ],
-          "team_a_sum": 7,
-          "team_b_sum": 7
-        },
-        {
-          "court": 2,
-          "team_a": [
-            {
-              "name": "Natasha"
-            },
-            {
-              "name": "Nikita"
-            }
-          ],
-          "team_b": [
-            {
-              "name": "Denis"
-            },
-            {
-              "name": "Sergei"
-            }
-          ],
-          "team_a_sum": 5,
-          "team_b_sum": 5
-        },
-        {
-          "court": 3,
-          "team_a": [
-            {
-              "name": "Alyona"
             },
             {
               "name": "Pavel"
@@ -458,23 +427,46 @@
           ],
           "team_b": [
             {
-              "name": "Katya Ev"
-            },
-            {
-              "name": "Yaro"
-            }
-          ],
-          "team_a_sum": 5,
-          "team_b_sum": 5
-        },
-        {
-          "court": 4,
-          "team_a": [
-            {
               "name": "Vanessa"
             },
             {
-              "name": "Slava"
+              "name": "Ignat"
+            }
+          ],
+          "team_a_sum": 7,
+          "team_b_sum": 7
+        },
+        {
+          "court": 2,
+          "court_name": "Outdoor Court 8",
+          "team_a": [
+            {
+              "name": "Angelina"
+            },
+            {
+              "name": "Zinovii"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Sergei"
+            },
+            {
+              "name": "Nikita"
+            }
+          ],
+          "team_a_sum": 7,
+          "team_b_sum": 7
+        },
+        {
+          "court": 3,
+          "court_name": "Oysho Court 5",
+          "team_a": [
+            {
+              "name": "Natasha"
+            },
+            {
+              "name": "Yaro"
             }
           ],
           "team_b": [
@@ -482,7 +474,29 @@
               "name": "Alex K"
             },
             {
+              "name": "Katya Ev"
+            }
+          ],
+          "team_a_sum": 4,
+          "team_b_sum": 4
+        },
+        {
+          "court": 4,
+          "court_name": "Outdoor Court 7",
+          "team_a": [
+            {
+              "name": "Alyona"
+            },
+            {
               "name": "Diana"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Denis"
+            },
+            {
+              "name": "Slava"
             }
           ],
           "team_a_sum": 3,
@@ -512,9 +526,10 @@
       "matches": [
         {
           "court": 1,
+          "court_name": "Central Court",
           "team_a": [
             {
-              "name": "Katya K"
+              "name": "Dima"
             },
             {
               "name": "Zhenya"
@@ -522,10 +537,10 @@
           ],
           "team_b": [
             {
-              "name": "Pavel"
+              "name": "Ignat"
             },
             {
-              "name": "Zinovii"
+              "name": "Nikita"
             }
           ],
           "team_a_sum": 8,
@@ -533,12 +548,35 @@
         },
         {
           "court": 2,
+          "court_name": "Outdoor Court 8",
+          "team_a": [
+            {
+              "name": "Angelina"
+            },
+            {
+              "name": "Pavel"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Danil"
+            },
+            {
+              "name": "Artem"
+            }
+          ],
+          "team_a_sum": 7,
+          "team_b_sum": 7
+        },
+        {
+          "court": 3,
+          "court_name": "Oysho Court 5",
           "team_a": [
             {
               "name": "Diana"
             },
             {
-              "name": "Nikita"
+              "name": "Zinovii"
             }
           ],
           "team_b": [
@@ -546,41 +584,21 @@
               "name": "Katya Ev"
             },
             {
-              "name": "Artem"
+              "name": "Katya K"
             }
           ],
           "team_a_sum": 6,
-          "team_b_sum": 6
-        },
-        {
-          "court": 3,
-          "team_a": [
-            {
-              "name": "Alex K"
-            },
-            {
-              "name": "Ignat"
-            }
-          ],
-          "team_b": [
-            {
-              "name": "Dima"
-            },
-            {
-              "name": "Sergei"
-            }
-          ],
-          "team_a_sum": 6,
-          "team_b_sum": 6
+          "team_b_sum": 5
         },
         {
           "court": 4,
+          "court_name": "Outdoor Court 7",
           "team_a": [
             {
               "name": "Alyona"
             },
             {
-              "name": "Angelina"
+              "name": "Sergei"
             }
           ],
           "team_b": [
@@ -588,11 +606,11 @@
               "name": "Natasha"
             },
             {
-              "name": "Danil"
+              "name": "Alex K"
             }
           ],
           "team_a_sum": 4,
-          "team_b_sum": 4
+          "team_b_sum": 3
         }
       ],
       "resting": [
@@ -618,9 +636,10 @@
       "matches": [
         {
           "court": 1,
+          "court_name": "Central Court",
           "team_a": [
             {
-              "name": "Dima"
+              "name": "Vanessa"
             },
             {
               "name": "Zhenya"
@@ -631,7 +650,7 @@
               "name": "Artem"
             },
             {
-              "name": "Pavel"
+              "name": "Ignat"
             }
           ],
           "team_a_sum": 8,
@@ -639,54 +658,57 @@
         },
         {
           "court": 2,
+          "court_name": "Outdoor Court 8",
           "team_a": [
             {
-              "name": "Danil"
+              "name": "Alex K"
+            },
+            {
+              "name": "Pavel"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Denis"
             },
             {
               "name": "Nikita"
             }
           ],
-          "team_b": [
-            {
-              "name": "Yaro"
-            },
-            {
-              "name": "Ignat"
-            }
-          ],
-          "team_a_sum": 7,
-          "team_b_sum": 7
+          "team_a_sum": 6,
+          "team_b_sum": 6
         },
         {
           "court": 3,
+          "court_name": "Oysho Court 5",
           "team_a": [
             {
-              "name": "Vanessa"
+              "name": "Angelina"
             },
             {
-              "name": "Angelina"
+              "name": "Yaro"
             }
           ],
           "team_b": [
             {
-              "name": "Alex K"
+              "name": "Dima"
             },
             {
-              "name": "Denis"
+              "name": "Katya K"
             }
           ],
-          "team_a_sum": 4,
-          "team_b_sum": 4
+          "team_a_sum": 6,
+          "team_b_sum": 6
         },
         {
           "court": 4,
+          "court_name": "Outdoor Court 7",
           "team_a": [
             {
               "name": "Natasha"
             },
             {
-              "name": "Katya K"
+              "name": "Danil"
             }
           ],
           "team_b": [
@@ -724,9 +746,10 @@
       "matches": [
         {
           "court": 1,
+          "court_name": "Central Court",
           "team_a": [
             {
-              "name": "Artem"
+              "name": "Yaro"
             },
             {
               "name": "Zhenya"
@@ -734,76 +757,79 @@
           ],
           "team_b": [
             {
-              "name": "Ignat"
-            },
-            {
-              "name": "Zinovii"
-            }
-          ],
-          "team_a_sum": 9,
-          "team_b_sum": 8
-        },
-        {
-          "court": 2,
-          "team_a": [
-            {
-              "name": "Alex K"
-            },
-            {
               "name": "Nikita"
-            }
-          ],
-          "team_b": [
-            {
-              "name": "Danil"
             },
             {
               "name": "Pavel"
             }
           ],
-          "team_a_sum": 6,
+          "team_a_sum": 8,
+          "team_b_sum": 8
+        },
+        {
+          "court": 2,
+          "court_name": "Outdoor Court 8",
+          "team_a": [
+            {
+              "name": "Danil"
+            },
+            {
+              "name": "Ignat"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Sergei"
+            },
+            {
+              "name": "Artem"
+            }
+          ],
+          "team_a_sum": 7,
           "team_b_sum": 7
         },
         {
           "court": 3,
+          "court_name": "Oysho Court 5",
+          "team_a": [
+            {
+              "name": "Slava"
+            },
+            {
+              "name": "Zinovii"
+            }
+          ],
+          "team_b": [
+            {
+              "name": "Dima"
+            },
+            {
+              "name": "Vanessa"
+            }
+          ],
+          "team_a_sum": 6,
+          "team_b_sum": 6
+        },
+        {
+          "court": 4,
+          "court_name": "Outdoor Court 7",
           "team_a": [
             {
               "name": "Alyona"
             },
             {
-              "name": "Sergei"
+              "name": "Katya Ev"
             }
           ],
           "team_b": [
+            {
+              "name": "Alex K"
+            },
             {
               "name": "Denis"
-            },
-            {
-              "name": "Dima"
             }
           ],
-          "team_a_sum": 4,
-          "team_b_sum": 5
-        },
-        {
-          "court": 4,
-          "team_a": [
-            {
-              "name": "Vanessa"
-            },
-            {
-              "name": "Yaro"
-            }
-          ],
-          "team_b": [
-            {
-              "name": "Katya Ev"
-            },
-            {
-              "name": "Slava"
-            }
-          ],
-          "team_a_sum": 4,
+          "team_a_sum": 3,
           "team_b_sum": 4
         }
       ],
@@ -830,9 +856,10 @@
       "matches": [
         {
           "court": 1,
+          "court_name": "Central Court",
           "team_a": [
             {
-              "name": "Yaro"
+              "name": "Danil"
             },
             {
               "name": "Zhenya"
@@ -840,62 +867,65 @@
           ],
           "team_b": [
             {
-              "name": "Artem"
+              "name": "Dima"
             },
             {
               "name": "Zinovii"
             }
           ],
           "team_a_sum": 8,
-          "team_b_sum": 8
+          "team_b_sum": 7
         },
         {
           "court": 2,
+          "court_name": "Outdoor Court 8",
           "team_a": [
             {
-              "name": "Katya Ev"
+              "name": "Denis"
             },
             {
-              "name": "Sergei"
+              "name": "Artem"
             }
           ],
           "team_b": [
             {
-              "name": "Slava"
+              "name": "Sergei"
+            },
+            {
+              "name": "Yaro"
+            }
+          ],
+          "team_a_sum": 6,
+          "team_b_sum": 6
+        },
+        {
+          "court": 3,
+          "court_name": "Oysho Court 5",
+          "team_a": [
+            {
+              "name": "Alyona"
             },
             {
               "name": "Angelina"
             }
           ],
-          "team_a_sum": 5,
-          "team_b_sum": 5
-        },
-        {
-          "court": 3,
-          "team_a": [
-            {
-              "name": "Natasha"
-            },
-            {
-              "name": "Dima"
-            }
-          ],
           "team_b": [
             {
-              "name": "Vanessa"
+              "name": "Diana"
             },
             {
-              "name": "Danil"
+              "name": "Vanessa"
             }
           ],
           "team_a_sum": 4,
-          "team_b_sum": 4
+          "team_b_sum": 5
         },
         {
           "court": 4,
+          "court_name": "Outdoor Court 7",
           "team_a": [
             {
-              "name": "Alyona"
+              "name": "Natasha"
             },
             {
               "name": "Katya K"
@@ -903,10 +933,10 @@
           ],
           "team_b": [
             {
-              "name": "Denis"
+              "name": "Katya Ev"
             },
             {
-              "name": "Diana"
+              "name": "Slava"
             }
           ],
           "team_a_sum": 4,
@@ -931,7 +961,7 @@
   ],
   "audit": {
     "repeat_partners": 0,
-    "repeat_opponents": 14,
+    "repeat_opponents": 11,
     "back_to_back_rests": 0,
     "play_count": {
       "Alex K": 6,

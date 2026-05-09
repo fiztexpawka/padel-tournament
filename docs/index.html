@@ -412,8 +412,9 @@ function teamHTML(team, label, sum) {
 }
 
 function courtHTML(match) {
+  const name = escapeHTML(match.court_name || `Court ${match.court}`);
   return `<div class="court">
-    <div class="court-header">Court ${match.court}</div>
+    <div class="court-header">${name}</div>
     ${teamHTML(match.team_a, 'A', match.team_a_sum)}
     <div class="vs">vs</div>
     ${teamHTML(match.team_b, 'B', match.team_b_sum)}
