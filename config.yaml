@@ -1,0 +1,23 @@
+# Tournament settings — edit these.
+# Lists are indexed by round (round 1 = first element).
+
+courts_per_round:                 [3, 3, 4, 4, 4, 4, 4, 4]
+
+# Max bracket diff between TEAMMATES in a match (within-team spread, upper bound).
+# 4 = teammates can be anyone; 1 = only adjacent brackets (tight).
+max_within_team_spread_per_round: [4, 4, 3, 3, 2, 2, 2, 2]
+
+# Min bracket diff between TEAMMATES in a match (lower bound, forces mixing).
+# 0 = no minimum; 2 = teammates must differ by at least 2 brackets.
+min_within_team_spread_per_round: [2, 0, 0, 0, 0, 0, 0, 0]
+
+# Per-player minimum override. Only applies in rounds where round-level min > 0.
+# e.g. Zhenya: 3 means in mixing rounds Zhenya's teammate must be 3+ brackets away.
+player_min_spread:
+  Zhenya: 3
+
+max_team_gap: 1   # |sum(team_a) - sum(team_b)| <= this (always enforced)
+seed: 42
+
+# Names for each court (index = court number - 1). Falls back to "Court N" if missing.
+court_names: ["Central Court", "Outdoor Court 8", "Oysho Court 5", "Outdoor Court 7"]

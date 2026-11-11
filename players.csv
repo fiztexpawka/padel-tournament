@@ -1,0 +1,23 @@
+name,bracket,with_alyona
+# Columns: name, bracket (1=weakest, 5=strongest), with_alyona (+ = can be Alyona's partner; - = cannot).
+# 3rd column is optional; default is +. Lines starting with # are ignored.
+Alex K, 2, +
+Denis, 2, +
+Danil, 3, -
+Alyona, 1, +
+Zinovii, 4, -
+Natasha, 1, +
+Slava, 2, -
+Artem, 4, -
+Nikita, 4, +
+Angelina, 3, +
+Katya K, 3, +
+Katya Ev, 2, +
+Yaro, 3, -
+Dima, 4, -
+Sergei, 3, +
+Diana, 2, +
+Pavel, 4, +
+Zhenya, 5, -
+Vanessa, 3, +
+Ignat, 4, -
